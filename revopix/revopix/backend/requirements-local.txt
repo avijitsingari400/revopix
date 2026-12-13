@@ -1,0 +1,6 @@
+# Only for AI_PROVIDERS=local (needs an NVIDIA GPU). Install the CUDA build of torch from pytorch.org first.
+-r requirements.txt
+torch>=2.5
+diffusers>=0.37
+transformers>=4.51
+accelerate>=1.0
